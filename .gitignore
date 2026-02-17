@@ -1,0 +1,14 @@
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.log
+.DS_Store
+
+web_data/
+_test/
+
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
